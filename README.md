@@ -1,16 +1,27 @@
 # zip1337
 
-I build multiplayer mods and tools for Mount & Blade II: Bannerlord, along with web tools and Discord bots.
+**Full stack JavaScript developer.** I build Discord bots and automation systems, along with the APIs, databases and panels behind them. I also make multiplayer mods for Mount & Blade II: Bannerlord.
 
-_Mount & Blade II: Bannerlord için çok oyunculu modlar ve araçlar, ayrıca web araçları ve Discord botları geliştiriyorum._
+_Full stack JavaScript geliştiricisiyim. Asıl işim Discord botları ve otomasyon sistemleri; bunların arkasındaki API, veritabanı ve panelleri de kendim yazıyorum. Ayrıca Bannerlord için çok oyunculu modlar geliştiriyorum._
+
+🌐 **[zip1337.blog](https://zip1337.blog)**
+
+## What I do
+
+| | |
+|---|---|
+| **Discord bots** | Moderation, tickets, roles and economy, custom commands, logging and web panels |
+| **Automation** | Data collection, notifications, reports and scheduled jobs |
+| **Full stack web** | APIs, databases and admin panels |
+| **Game modding** | Server-side mods and tools for Bannerlord multiplayer |
+
+**Stack:** JavaScript, TypeScript, Node.js, Express, discord.js, React, Tailwind, Python, SQL and NoSQL, Linux. C# for game mods.
 
 ## Projects
 
-| Project | What it does | Stack |
+| Project | What it is | Source |
 |---|---|---|
-| [CONVOY](https://github.com/zip1337/convoy-bannerlord) | Escort game mode for Bannerlord multiplayer, with an engine-free rules core and 145 unit tests. In development. | C# |
-| [FlorenceSkirmishTR](https://github.com/zip1337/FlorenceSkirmishTR) | Skirmish matchmaking and statistics for Bannerlord dedicated servers | C# |
-| [Bannerlord Mod Check](https://github.com/zip1337/bannerlord-mod-check) | GitHub Action and command-line tool that finds packaging mistakes in Bannerlord mods | Python |
-| [Ultimate Converter Pro](https://github.com/zip1337/ultimateconverter) | Converts audio, video, images and documents on your own computer | Python, Flask, FFmpeg |
-
-Bug reports and pull requests are welcome in English or Turkish, in the issue tracker of each project.
+| [PublicSkirmish](https://github.com/zip1337/PublicSkirmish) | Matchmaking and statistics for Bannerlord servers, connected to a Discord bot. Used with a pool of about 200 players. | Private |
+| [Bannerlord Mod Check](https://github.com/zip1337/bannerlord-mod-check) | GitHub Action and command-line tool that finds packaging mistakes in Bannerlord mods | Open, MIT |
+| [CONVOY](https://github.com/zip1337/convoy-bannerlord) | Escort game mode for Bannerlord multiplayer, in development | Private |
+| [Ultimate Converter Pro](https://github.com/zip1337/ultimateconverter) | Converts audio, video, images and documents on your own computer | Private |
