@@ -21,7 +21,7 @@ _Full stack JavaScript geliştiricisiyim. Asıl işim Discord botları ve otomas
 
 | Project | What it is | Source |
 |---|---|---|
-| [PublicSkirmish](https://github.com/zip1337/PublicSkirmish) | Matchmaking and statistics for Bannerlord servers, connected to a Discord bot. Used with a pool of about 200 players. | Private |
+| [PublicSkirmish](https://github.com/zip1337/PublicSkirmish) | Matchmaking and statistics for Bannerlord servers, connected to a Discord bot. Used with a pool of about 200 players. | Open, MIT |
 | [Bannerlord Mod Check](https://github.com/zip1337/bannerlord-mod-check) | GitHub Action and command-line tool that finds packaging mistakes in Bannerlord mods | Open, MIT |
 | [CONVOY](https://github.com/zip1337/convoy-bannerlord) | Escort game mode for Bannerlord multiplayer, in development | Private |
 | [Ultimate Converter Pro](https://github.com/zip1337/ultimateconverter) | Converts audio, video, images and documents on your own computer | Private |
